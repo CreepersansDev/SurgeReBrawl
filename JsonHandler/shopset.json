@@ -1,0 +1,32 @@
+[
+    {
+        "SUBTITLE":"ПКМ - для кого-то кнопка на мышке\nдля кого-то мега пак.",
+        "offerID": 11,
+        "Background":"offer_bgr_draco",
+        "TITLE":"СКИНЫ!!!!!!!!!!",
+        "ExtraID": [
+            29, 872
+        ]
+        
+    },
+    {
+        "SUBTITLE":"Начнём первую игру!\n         Ведь, скоро в бою.",
+        "offerID": 12,
+        "Background":"offer_bgr_rarity_chromatic",
+        "TITLE":"Специально для вас!",
+        "ExtraID": [
+            29,130
+        ]
+        
+    },
+    {
+        "SUBTITLE":"Test!\n         Test Shopset",
+        "offerID": 9,
+        "Background":"offer_bgr_babyshark",
+        "TITLE":"Code: RT104!",
+        "ExtraID": [
+            29,203
+        ]
+        
+    }
+]

@@ -1,0 +1,664 @@
+[{
+    "SpecialOfferID" :1484123,
+    "rewards":[ 
+        {
+            "ItemType": 16,
+            "Amount" : 234,
+            "CsvID":[0,0],
+            "ExtraID":0
+        },
+        {
+            "ItemType": 4,
+            "Amount" : 1,
+            "CsvID":[29,0],
+            "ExtraID":29
+        }
+    ],
+    "Currency" : 0,
+    "Cost" : 6,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":3,
+    "OfferText":"Тестовый Набор!!!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_giftshop",
+    "TypeBenefit":1,
+    "Benefit":13,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,11],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : true,    
+    "Day":1,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" :14454123,
+    "rewards":[ 
+        {
+            "ItemType": 4,
+            "Amount" : 1,
+            "CsvID":[29,0],
+            "ExtraID":824
+        }
+    ],
+    "Currency" : 0,
+    "Cost" : 599,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":799,
+    "OfferText":"Годзилла за полцены!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_giftshop",
+    "TypeBenefit":2,
+    "Benefit":178923123,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,11],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 1000,
+    "GiftMode" : true,
+    "Day":2,
+    "OfferMode": 1
+},
+{
+    "SpecialOfferID" :14454163,
+    "rewards":[ 
+        {
+            "ItemType": 4,
+            "Amount" : 1,
+            "CsvID":[29,0],
+            "ExtraID":203
+        }
+    ],
+    "Currency" : 0,
+    "Cost" : 299,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":599,
+    "OfferText":"Возращение 2 Сезона Бравл Пасс!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_giftshop",
+    "TypeBenefit":2,
+    "Benefit":178923123,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,11],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 10000,
+    "GiftMode" : true,
+    "Day":3,
+    "OfferMode": 1
+},
+{
+    "SpecialOfferID" :88454163,
+    "rewards":[ 
+        {
+            "ItemType": 4,
+            "Amount" : 1,
+            "CsvID":[29,0],
+            "ExtraID":844
+        }
+    ],
+    "Currency" : 0,
+    "Cost" : 1,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"Почти бесплатно!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_squad",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [0,0],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" :88333363,
+    "rewards":[ 
+        {
+            "ItemType": 25,
+            "Amount" : 1,
+            "CsvID":[28,0],
+            "ExtraID":154
+        }
+    ],
+    "Currency" : 0,
+    "Cost" : 19,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":70,
+    "OfferText":"Почти бесплатно!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_squad",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,5],
+    "ShopStyleSet" : [70,3],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" :8831579363,
+    "rewards":[ 
+        {
+            "ItemType": 19,
+            "Amount" : 1,
+            "CsvID":[52,154],
+            "ExtraID":154
+        }
+    ],
+    "Currency" : 0,
+    "Cost" : 19,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":70,
+    "OfferText":"Почти бесплатно!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_squad",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,4],
+    "ShopStyleSet" : [70,3],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" :88363,
+    "rewards":[ 
+        {
+            "ItemType": 3,
+            "Amount" : 1,
+            "CsvID":[16,76],
+            "ExtraID":0
+        },
+        {
+            "ItemType": 3,
+            "Amount" : 1,
+            "CsvID":[16,77],
+            "ExtraID":0
+        } 
+    ],
+    "Currency" : 0,
+    "Cost" : 0,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":700,
+    "OfferText":"Подарок от проекта!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_squad",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "TimeToGet" : 1000,
+    "ShopPanelLayouts" : [69,12],
+    "ShopStyleSet" : [70,0],
+    "OneTimeOffer":true,
+    "GiftMode" : true,
+    "Day":1,
+    "OfferMode": 1
+},
+{
+    "SpecialOfferID" :88999363,
+    "rewards":[ 
+        {
+            "ItemType": 16,
+            "Amount" : 10000,
+            "CsvID":[0,0],
+            "ExtraID":0
+        }
+    ],
+    "Currency" : 0,
+    "Cost" : 1,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"Почти бесплатно!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_squad",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [0,0],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" :777,
+    "rewards":[ 
+        {
+            "ItemType": 16,
+            "Amount" : 777,
+            "CsvID":[0,0],
+            "ExtraID":0
+        },
+        {
+            "ItemType": 1,
+            "Amount" : 777,
+            "CsvID":[0,0],
+            "ExtraID":0
+        },
+        {
+            "ItemType": 1,
+            "Amount" : 777,
+            "CsvID":[0,0],
+            "ExtraID":0
+        }
+    ],
+    "Currency" : 0,
+    "Cost" : 1,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"777",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_rarity_chromatic",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [0,0],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" :888999,
+    "rewards":[ 
+        {
+            "ItemType": 16,
+            "Amount" : 789,
+            "CsvID":[0,0],
+            "ExtraID":0
+        },
+        {
+            "ItemType": 1,
+            "Amount" : 789,
+            "CsvID":[0,0],
+            "ExtraID":0
+        }
+    ],
+    "Currency" : 1,
+    "Cost" : 1,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"NOTEST OFFER!!!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_rarity_chromatic",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [0,0],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 73711,
+    "rewards":[ 
+        {
+            "ItemType": 16,
+            "Amount" : 789,
+            "CsvID":[0,0],
+            "ExtraID":0
+        },
+        {
+            "ItemType": 1,
+            "Amount" : 789,
+            "CsvID":[0,0],
+            "ExtraID":0
+        }
+    ],
+    "Currency" : 1,
+    "Cost" : 1,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"TEST OFFER!!!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_city",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,9],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":1,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 73712,
+    "rewards":[ 
+        {
+            "ItemType": 16,
+            "Amount" : 789,
+            "CsvID":[0,0],
+            "ExtraID":0
+        },
+        {
+            "ItemType": 1,
+            "Amount" : 789,
+            "CsvID":[0,0],
+            "ExtraID":0
+        }
+    ],
+    "Currency" : 1,
+    "Cost" : 1,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"TEST OFFER!!!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_city",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,9],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":2,
+    "OfferMode": 0
+},{
+    "SpecialOfferID" : 73713,
+    "rewards":[ 
+        {
+            "ItemType": 16,
+            "Amount" : 789,
+            "CsvID":[0,0],
+            "ExtraID":0
+        },
+        {
+            "ItemType": 1,
+            "Amount" : 789,
+            "CsvID":[0,0],
+            "ExtraID":0
+        }
+    ],
+    "Currency" : 1,
+    "Cost" : 1,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"TEST OFFER!!!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_city",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,9],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":3,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 73513,
+    "rewards":[ 
+        {
+            "ItemType": 19,
+            "Amount" : 1,
+            "CsvID":[0,0],
+            "ExtraID":1724        }
+    ],
+    "Currency" : 1,
+    "Cost" : 1,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"TEST OFFER!!!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_city",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,9],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":4,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 11111111111,
+    "rewards":[ 
+        {
+            "ItemType": 4,
+            "Amount" : 1,
+            "CsvID":[0,0],
+            "ExtraID":29
+        },
+        {
+            "ItemType": 3,
+            "Amount" : 1,
+            "CsvID":[16,0],
+            "ExtraID":0
+        }
+    ],
+    "Currency" : 1,
+    "Cost" : 10,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"TEST OFFER!!!",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_city",
+    "TypeBenefit":1,
+    "Benefit":100,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,9],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 137571273771351,
+    "rewards":[ 
+        {
+            "ItemType": 4,
+            "Amount" : 1,
+            "CsvID":[0,0],
+            "ExtraID":29
+        },
+        {
+            "ItemType": 3,
+            "Amount" : 1,
+            "CsvID":[16,0],
+            "ExtraID":0
+        }
+        
+    ],
+    "Currency" : 0,
+    "Cost" : 79,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":149,
+    "OfferText":"NewTest",
+    "OpenMenu":false,
+    "Background" : "offer_bgr_brawloween",
+    "TypeBenefit":0,
+    "Benefit":0,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,1],
+    "ShopStyleSet" : [70,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 137571273771351,
+    "rewards":[ 
+        {
+            "ItemType": 24,
+            "Amount" : 1,
+            "CsvID":[0,0],
+            "ExtraID":345
+        },
+        {
+            "ItemType": 24,
+            "Amount" : 1,
+            "CsvID":[0,0],
+            "ExtraID":343
+        },
+        {
+            "ItemType": 24,
+            "Amount" : 1,
+            "CsvID":[0,0],
+            "ExtraID":342
+        }
+    ],
+    "Currency" : 0,
+    "Cost" : 149,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":199,
+    "OfferText":"NewTest",
+    "OpenMenu":false,
+    "Background" : "",
+    "TypeBenefit":0,
+    "Benefit":0,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [69,0],
+    "ShopStyleSet" : [0,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 1312315341927417924712,
+    "rewards":[ 
+        {
+            "ItemType": 21,
+            "Amount" : 1,
+            "CsvID":[0,0],
+            "ExtraID":0
+        }
+        
+    ],
+    "Currency" : 0,
+    "Cost" : 79,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":149,
+    "OfferText":"NewTest",
+    "OpenMenu":false,
+    "Background" : "",
+    "TypeBenefit":0,
+    "Benefit":0,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [0,0],
+    "ShopStyleSet" : [0,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 13123151341927417924712,
+    "rewards":[ 
+        {
+            "ItemType": 22,
+            "Amount" : 1,
+            "CsvID":[16,0],
+            "ExtraID":0
+        }
+        
+    ],
+    "Currency" : 0,
+    "Cost" : 79,
+    "TimeLeft" : 199012,
+    "DailyOffer":false,
+    "OldPrice":149,
+    "OfferText":"NewTest",
+    "OpenMenu":false,
+    "Background" : "",
+    "TypeBenefit":0,
+    "Benefit":0,
+    "OneTimeOffer":true,
+    "ShopPanelLayouts" : [0,0],
+    "ShopStyleSet" : [0,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 1312315341917924712,
+    "rewards":[ 
+        {
+            "ItemType": 1,
+            "Amount" : 100,
+            "CsvID":[0,0],
+            "ExtraID":0
+        }
+        
+    ],
+    "Currency" : 0,
+    "Cost" : 0,
+    "TimeLeft" : 0,
+    "DailyOffer":true,
+    "OldPrice":0,
+    "OfferText":"NewTest",
+    "OpenMenu":false,
+    "Background" : "",
+    "TypeBenefit":0,
+    "Benefit":0,
+    "OneTimeOffer":false,
+    "ShopPanelLayouts" : [0,0],
+    "ShopStyleSet" : [0,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+},
+{
+    "SpecialOfferID" : 13123153411239117924712,
+    "rewards":[ 
+        {
+            "ItemType": 3,
+            "Amount" : 1,
+            "CsvID":[16,0],
+            "ExtraID":0
+        }
+        
+    ],
+    "Currency" : 0,
+    "Cost" : 0,
+    "TimeLeft" : 0,
+    "DailyOffer":false,
+    "OldPrice":0,
+    "OfferText":"NewTest",
+    "OpenMenu":false,
+    "Background" : "",
+    "TypeBenefit":0,
+    "Benefit":0,
+    "OneTimeOffer":false,
+    "ShopPanelLayouts" : [0,0],
+    "ShopStyleSet" : [0,0],
+    "TimeToGet" : 0,
+    "GiftMode" : false,
+    "Day":0,
+    "OfferMode": 0
+}
+]
