@@ -215,7 +215,7 @@ class OwnHomeDataMessage(PiranhaMessage):
 
         self.writeVInt(0)
        
-        ByteStreamHelper.encodeIntList(self, [20, 35, 75, 140, 290, 480, 800, 1250, 1875, 2800])
+        ByteStreamHelper.encodeIntList(self, [20, 35, 75, 140, 290, 480, 800, 1250, 1875, 2800]) #HeroUplevel in money
         ByteStreamHelper.encodeIntList(self, [30, 80, 170, 360]) # Gems? Coins Price
         ByteStreamHelper.encodeIntList(self, [300, 880, 2040, 4680]) # Shop Coins Amount
 
