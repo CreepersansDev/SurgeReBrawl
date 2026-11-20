@@ -322,7 +322,7 @@ class OwnHomeDataMessage(PiranhaMessage):
         self.writeVInt(0)
         self.writeVInt(0)
 
-        self.writeVInt(0)
+        self.writeVInt(0) # Дорога старр
         for i in range(0):
             self.writeDataReference(16, 1+i)
             self.writeVInt(10+i*30) # CreditsNeeded
