@@ -5,7 +5,7 @@ from Heart.Commands.LogicCommand import LogicCommand
 from Heart.Messaging import Messaging
 from Heart.Packets.Server.HomeLogic.ShopLoad import ShopInfo
 from Heart.Utils.Player import Player
-from gameassets.CSVreader.skins import Skins
+from CSVreader.skins import Skins
 
 class PurchaseOfferCommand(LogicCommand):
     def __init__(self, commandData):

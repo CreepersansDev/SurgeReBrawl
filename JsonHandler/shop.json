@@ -637,7 +637,7 @@
     "rewards":[ 
         {
             "ItemType": 3,
-            "Amount" : 1,
+            "Amount" : 5,
             "CsvID":[16,0],
             "ExtraID":0
         }

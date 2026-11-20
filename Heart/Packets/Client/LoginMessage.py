@@ -53,10 +53,12 @@ class LoginMessage(PiranhaMessage):
             db_instance = DatabaseHandler()
             if db_instance.playerExist(fields["PassToken"], fields["AccountID"]):
                 player_data = json.loads(db_instance.getPlayerEntry(fields["AccountID"])[2])
-                print(player_data["OwnedBrawlers"][0])
+                print(player_data["OwnedBrawlers"])
                 db_instance.loadAccount(calling_instance.player, fields["AccountID"])
+                print(player_data["OwnedBrawlers"])
             else:
                 db_instance.createAccount(calling_instance.player.getDataTemplate(fields["AccountID"][0], fields["AccountID"][1], fields["PassToken"]))
+                
                 
             contentUpdateInfo = Helper.getContentUpdaterInfo()
             if JsonHandler.JsonLoadData.ServerConfig[0]["EnableContentUpdate"] == True and fields["ResourceSha"] != contentUpdateInfo[1]:

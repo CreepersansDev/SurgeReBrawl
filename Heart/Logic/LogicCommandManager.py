@@ -1,3 +1,4 @@
+from Heart.Commands.Client.LevelUpCommand import LevelUpCommand
 from Heart.Commands.Client.ClaimRankUpRewardCommand import ClaimRankUpRewardCommand
 from Heart.Commands.Client.LogicSelectSkinCommand import LogicSelectSkinCommand
 from Heart.Commands.Client.PurchaseOfferCommand import PurchaseOfferCommand
@@ -49,7 +50,7 @@ class LogicCommandManager:
         517: ClaimRankUpRewardCommand,
         518: 'PurchaseTicketsCommand',
         519: PurchaseOfferCommand,
-        520: 'LevelUpCommand',
+        520: LevelUpCommand,
         521: 'PurchaseHeroLvlUpMaterialCommand',
         522: 'HeroSeenCommand',
         523: 'ClaimAdRewardCommand',

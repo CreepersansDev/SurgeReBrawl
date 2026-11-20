@@ -4,8 +4,8 @@ from Heart.Commands.LogicCommand import LogicCommand
 from Heart.Messaging import Messaging
 from DB.DatabaseHandler import DatabaseHandler
 from Heart.Utils.Player import Player
-from gameassets.CSVreader.Brawlers import Brawlers
-from gameassets.CSVreader.skins import Skins
+from CSVreader.Brawlers import Brawlers
+from CSVreader.skins import Skins
 
 class LogicSelectSkinCommand(LogicCommand):
     def __init__(self, commandData):

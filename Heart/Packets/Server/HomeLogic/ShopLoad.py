@@ -135,17 +135,17 @@ class ShopInfo():
                         brawler_data = {'CardID': 0, 'Trophies': 1250, 'HighestTrophies': 1250, 'PowerLevel': int(i["Amount"])}
 
 
-                        player_data["OwnedBrawlers"][brawler_id] = brawler_data
+                        player_data["OwnedBrawlers"][str(brawler_id)] = brawler_data
                         player_data["OwnedBrawlers"] = dict(
                         sorted(player_data["OwnedBrawlers"].items(), key=lambda x: int(x[0]))
                         )
-                        player.OwnedBrawlers[brawler_id] = brawler_data
-                        player.OwnedBrawlers = dict(
+                        #player.OwnedBrawlers[brawler_id] = player_data["OwnedBrawlers"]
+                        """player.OwnedBrawlers = dict(
                         sorted(player_data["OwnedBrawlers"].items(), key=lambda x: int(x[0]))
-                        )
+                        )"""
 
                         print(i["CsvID"][1])
-                        print("один боец: ",player_data["OwnedBrawlers"][i["CsvID"][1]])
+                        print("один боец: ",player_data["OwnedBrawlers"][str(i["CsvID"][1])])
                         print("весь словарь: ",player_data["OwnedBrawlers"])
                         
 
