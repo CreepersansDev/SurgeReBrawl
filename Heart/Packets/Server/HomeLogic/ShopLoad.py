@@ -131,15 +131,18 @@ class ShopInfo():
                         box['Items'].append(item)
                         
                         
-                        brawler_id = i["CsvID"][1]
-                        brawler_data = {'CardID': 0, 'Trophies': 1250, 'HighestTrophies': 1250, 'PowerLevel': i["Amount"]}
+                        brawler_id = int(i["CsvID"][1])
+                        brawler_data = {'CardID': 0, 'Trophies': 1250, 'HighestTrophies': 1250, 'PowerLevel': int(i["Amount"])}
 
 
                         player_data["OwnedBrawlers"][brawler_id] = brawler_data
                         player_data["OwnedBrawlers"] = dict(
                         sorted(player_data["OwnedBrawlers"].items(), key=lambda x: int(x[0]))
                         )
-
+                        player.OwnedBrawlers[brawler_id] = brawler_data
+                        player.OwnedBrawlers = dict(
+                        sorted(player_data["OwnedBrawlers"].items(), key=lambda x: int(x[0]))
+                        )
 
                         print(i["CsvID"][1])
                         print("один боец: ",player_data["OwnedBrawlers"][i["CsvID"][1]])
@@ -151,6 +154,7 @@ class ShopInfo():
                     player_data["delivery_items"]['Boxes'].append(box)    
                 offer_id = str(offer["SpecialOfferID"])
                 player_data["PurchaseOffers"][offer_id] = True
+                player.PurchaseOffers[offer_id] = True
 
                 print("Куплено:", player.PurchaseOffers.get(offer_id, False))
                 print("Тип ID:", offer["rewards"])

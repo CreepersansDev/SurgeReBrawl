@@ -1,3 +1,4 @@
 *.exe
 *.jar
 __pycache__/
+*.sqlite
