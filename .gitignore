@@ -2,3 +2,5 @@
 *.jar
 __pycache__/
 *.sqlite
+*.txt
+TEST.py

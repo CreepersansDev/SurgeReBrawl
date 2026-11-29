@@ -1,0 +1,142 @@
+[
+{   
+    "пусть теперь TEXT для не ивентовых это просто записи" : "так что вот",
+    "IDEvent":36,
+    "TimeLeft":999999,
+    "TokensCount":10,
+    "MapId":737,
+    "TypeEvent" : 1,
+    "modficator" : [
+        34,35,36
+    ],
+    "eventON": true,
+    "Text" : "Годзилла эвент"
+},
+{
+    "IDEvent":8,
+    "TimeLeft":10,
+    "TokensCount":0,
+    "MapId":15,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "Столкновение"
+},
+{
+    "IDEvent":4,
+    "TimeLeft":10,
+    "TokensCount":0,
+    "MapId":25,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "БравлБол"
+},
+{
+    "IDEvent":5,
+    "TimeLeft":10,
+    "TokensCount":0,
+    "MapId":9,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "Захват кристалов"
+},
+{
+    "IDEvent":6,
+    "TimeLeft":10,
+    "TokensCount":0,
+    "MapId":529,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "Нокаут"
+},
+{
+    "IDEvent":7,
+    "TimeLeft":10,
+    "TokensCount":0,
+    "MapId":67,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "Бой с боссом"
+},
+{
+    "IDEvent":30,
+    "TimeLeft":10,
+    "TokensCount":0,
+    "MapId":417,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "Ограбление"
+},
+{
+    "IDEvent":31,
+    "TimeLeft":10,
+    "TokensCount":0,
+    "MapId":600,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "Зачистка/баскетбой"
+},
+{
+    "IDEvent":32,
+    "TimeLeft":10,
+    "TokensCount":0,
+    "MapId":570,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "Дуэли" 
+},
+{
+    "IDEvent":18,
+    "TimeLeft":10,
+    "TokensCount":0,
+    "MapId":67,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "Вроде чёт пишется"
+},
+{
+    "THISIS RANKED": "DON'T DELETE THIS",
+    "IDEvent":14,
+    "TimeLeft":10000,
+    "TokensCount":0,
+    "MapId":-1,
+    "TypeEvent" : 2,
+    "modficator" : [-1],
+    "rankedmaps" : [67,67,67],
+    "rankedmaps2" : [68,68,68],
+    "rankedmodifier" : [23,21,20]
+},
+{
+    "THISIS PIG": "DON'T DELETE THIS",
+    "IDEvent":35,
+    "TimeLeft":10000,
+    "TokensCount":0,
+    "MapId":-1,
+    "TypeEvent" : 2,
+    "modficator" : [-1],
+    "ClubPiggyMaps" : [67,67,67],
+    "ClubPiggyMaps2" : [68,68,68],
+    "ClubPiggyModifier" : [23,21,20],
+    "ClubPiggyRewards" : [100,50,20]
+},
+{
+    "IDEvent":34,
+    "TimeLeft":10000,
+    "TokensCount":0,
+    "MapId": -1,
+    "TypeEvent" : 2,
+    "modficator" : [],
+    "eventON": false,
+    "Text" : "Вроде чёт пишется"
+}
+
+
+]

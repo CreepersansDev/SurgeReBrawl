@@ -11,7 +11,7 @@ class JsonLoadData:
         JsonLoadData.ShopData = json.loads(open("JsonHandler/Shop.json", 'r', encoding='utf-8').read())
         JsonLoadData.ShopSet = json.loads(open("JsonHandler/ShopSet.json", 'r', encoding='utf-8').read())
         
-        #JsonLoadData.EventsData = json.loads(open("JsonHandler/Events.json", 'r', encoding='utf-8').read())
+        JsonLoadData.EventsData = json.loads(open("JsonHandler/Event.json", 'r', encoding='utf-8').read())
         #JsonLoadData.QuestsData = json.loads(open("JsonHandler/Quests.json", 'r', encoding='utf-8').read())
 
     def LoginPreLoad():

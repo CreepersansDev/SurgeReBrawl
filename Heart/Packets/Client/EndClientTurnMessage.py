@@ -28,10 +28,12 @@ class EndClientTurnMessage(PiranhaMessage):
                 if command is not None:
                     fields["Commands"][i]["Fields"] = command.decode(self)
                     fields["Commands"][i]["Instance"] = command
+            
         return fields
 
     def execute(message, calling_instance, fields):
         fields["Socket"] = calling_instance.client
+        print("команда вроде: ",fields["Commands"])
         for command in fields["Commands"]:
             if "Instance" not in command.keys():
                 return

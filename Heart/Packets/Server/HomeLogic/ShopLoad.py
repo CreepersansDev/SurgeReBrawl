@@ -126,7 +126,7 @@ class ShopInfo():
                         box['Items'].append(item)
                         player_data["Blings"] += i["Amount"]
                         player.Blings += i["Amount"]
-                    if i["ItemType"] == 3:
+                    if i["ItemType"] == 3: # НЕ ТРОГАТЬ ДАННЫЙ ИНСТРУМЕНТАРИЙ
                         item = {'Amount': i["Amount"], 'DataRef': i["CsvID"], 'RewardID': 1}
                         box['Items'].append(item)
                         

@@ -79,3 +79,24 @@ class Brawlers:
                 line_count += 1
 
         return BrawlerID
+
+    def getBrawlerInfoByName(name):
+            with open('gameassets/csv_logic/cards.csv', encoding="utf-8") as csv_file:
+                csv_reader = csv.reader(csv_file, delimiter=',')
+                line_count = 0
+                for row in csv_reader:
+    
+                    if line_count == 0 or line_count == 1:
+                        line_count += 1
+                    else:
+                        if row[3] == name and row[8] == "0":
+                            print(line_count)
+                            CardAll = row
+                            #if CardAll['Blings'] == 0 and CardAll['Gems'] == 0 and CardAll['Coins'] == 0:
+                                #pass
+                            print(row)
+                            break
+                        if row[0] != "":
+                            line_count += 1
+
+            return CardAll,line_count

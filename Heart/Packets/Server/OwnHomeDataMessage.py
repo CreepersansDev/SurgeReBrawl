@@ -60,9 +60,9 @@ class OwnHomeDataMessage(PiranhaMessage):
         self.writeBoolean(True)
         self.writeVInt(0)
         self.writeVInt(115)
-        self.writeVInt(335442)
-        self.writeVInt(1001442)
-        self.writeVInt(5778642)  #brawl pass season timer
+        self.writeVInt(4444) # Конец трофейной
+        self.writeVInt(15)
+        self.writeVInt(13)  #brawl pass season timer
 
         self.writeVInt(120)
         self.writeVInt(200)
@@ -91,21 +91,24 @@ class OwnHomeDataMessage(PiranhaMessage):
         self.writeString(player.Region) # location
         self.writeString(player.ContentCreator) # supported creator
 
-        self.writeVInt(24) # count
+        self.writeVInt(39)# count
         
         #первое значение это кол-во, а второе айди
-        
+        self.writeVLong(312312,1)
         self.writeVLong(1, 2)  # Unknown
         self.writeVLong(player.TokensGained, 3)  # Tokens Gained
         player.TokensGained = 0
         self.writeVLong(player.TrophiesGained, 4)  # Trophies Gained
+        self.writeVLong(555,5)
         player.TrophiesGained = 0
         self.writeVLong(player.IntValueEntry['DemoAccount'], 6)  # Demo Account
         self.writeVLong(0, 7)  # Invites Blocked
         self.writeVLong(0, 8)  # Star Points Gained
         self.writeVLong(1, 9)  # Show Star Points
         self.writeVLong(0, 10)  # Power Play Trophies Gained
+        self.writeVLong(2311,11)
         self.writeVLong(1, 12)  # Unknown
+        self.writeVLong(23333,13)
         self.writeVLong(player.CoinsGained, 14)  # Coins Gained
         player.CoinsGained = 0
         self.writeVLong(player.IntValueEntry['SocialAge'], 15)  # AgeScreen | 3 = underage (disable social media) | 1 = age popup
@@ -119,12 +122,22 @@ class OwnHomeDataMessage(PiranhaMessage):
         self.writeVLong(1, 22)
         self.writeVLong(0, 23)  # Club Trophies Gained
         self.writeVLong(1, 24)  # Have already watched club league stupid animation
+        self.writeVLong(23,25)
+        self.writeVLong(23,26)
+        self.writeVLong(23,27)
         self.writeVLong(32447, 28)  # делит
+        self.writeVLong(1,29)
+        self.writeVLong(23,30) #крутые лягушки
+        self.writeVLong(1,31)
         self.writeVLong(player.BlingGained, 32)  # Bling Gained
         player.BlingGained = 0
+        self.writeVLong(25,33) # хромо кредиты
+        self.writeVLong(1,34)
+        self.writeVLong(1,35)
+        self.writeVLong(1,36)
         self.writeVLong(player.IntValueEntry['WinStreak'], 37)  # WinStreak
         self.writeVLong(0, 38)
-
+        self.writeVLong(1,39)
         
         self.writeVInt(1)
         for i in range(1):
@@ -316,6 +329,49 @@ class OwnHomeDataMessage(PiranhaMessage):
         self.writeVInt(0) 
         self.writeVInt(0)
         self.writeBoolean(False) # Login Calendar
+        for i in range(0): # главный цикл
+            self.writeVInt(1)
+            for j in range(1): # LogicLoginCalendarTrack::encode
+                self.writeVInt(0)
+                self.writeVInt(1)
+                for x in range(1): #LogicLoginCalendarDay::encode
+                    self.writeVInt(0)
+                    self.writeVInt(1)
+                    for chet in range(1): #LogicLoginCalendarRewardOption::encode
+                        self.writeVInt(1)  # ItemType
+                        self.writeVInt(1337) # Amount
+                        self.writeDataReference(0,0)  # CsvID
+                        self.writeVInt(0) # SkinID
+                        self.writeBoolean(False)# надеюсь оно не ебёнется
+            self.writeVInt(1)
+            for i in range(1):
+                self.writeVInt(1)
+                for j in range(1): # LogicLoginCalendarTrack::encode
+                    self.writeVInt(0)
+                    self.writeVInt(1)
+                    for x in range(1): #LogicLoginCalendarDay::encode
+                        self.writeVInt(0)
+                        self.writeVInt(1)
+                        for chet in range(1): #LogicLoginCalendarRewardOption::encode
+                            self.writeVInt(1)  # ItemType
+                            self.writeVInt(1337) # Amount
+                            self.writeDataReference(0,0)  # CsvID
+                            self.writeVInt(0) # SkinID
+                            self.writeBoolean(False)# надеюсь оно не ебёнется
+            self.writeVInt(1)
+            self.writeVInt(1)
+            self.writeVInt(1)
+            self.writeVInt(1)
+
+            self.writeVInt(1)
+            self.writeVInt(0) # хз крашит
+            self.writeVInt(1)
+            self.writeVInt(1)
+            
+        
+                        
+
+
         self.writeVInt(0)
         self.writeBoolean(True) # Starr Road
         self.writeVInt(0)
@@ -336,11 +392,11 @@ class OwnHomeDataMessage(PiranhaMessage):
         self.writeVInt(0)
 
         
-        self.writeVInt(1) # Mastery
-        for i in range(1):
+        self.writeVInt(82) # Mastery
+        for i in range(82):
             self.writeVInt(999999) #count MasteryPoints
-            self.writeVInt(1) #reward claim?
-            self.writeDataReference(16,0)
+            self.writeVInt(1) #reward claimed?
+            self.writeDataReference(16,i)
     
         #BattleCard
         self.writeDataReference(100,1)#xd
