@@ -7,10 +7,13 @@ from Heart.Packets.Client.GoHomeFromOfflinePractiseMessage import GoHomeFromOffl
 from Heart.Packets.Client.GoHomeMessage import GoHomeMessage
 from Heart.Packets.Client.GetPlayerProfileMessage import GetPlayerProfileMessage
 from Heart.Packets.Client.KeepAliveMessage import KeepAliveMessage
+from Heart.Packets.Client.MatchmakeRequestMessage import MatchmakeRequestMessage
 from Heart.Packets.Client.mapmaker.mapmakeropen import mapmakeropen
 from Heart.Packets.Server.BattleEndMessage import BattleEndMessage
+from Heart.Packets.Server.Battles.UdpConnectionInfoMessage import UdpConnectionInfoMessage
 from Heart.Packets.Server.LoginFailedMessage import LoginFailedMessage
 from Heart.Packets.Server.LoginOkMessage import LoginOkMessage
+from Heart.Packets.Server.MatchMakingStatusMessage import MatchMakingStatusMessage
 from Heart.Packets.Server.OutOfSyncMessage import OutOfSyncMessage
 from Heart.Packets.Server.ServerHelloMessage import ServerHelloMessage
 from Heart.Packets.Server.AvailableServerCommandMessage import AvailableServerCommandMessage
@@ -19,11 +22,13 @@ from Heart.Packets.Server.OwnHomeDataMessage import OwnHomeDataMessage
 from Heart.Packets.Server.KeepAliveServerMessage import KeepAliveServerMessage
 from Heart.Packets.Server.PlayerProfileMessage import PlayerProfileMessage
 from Heart.Packets.Server.ShutdownStartedMessage import ShutdownStartedMessage
+from Heart.Packets.Server.Battles.StartLoadingMessage import StartLoadingMessage
 
 
 
 class LogicLaserMessageFactory:
     messagesList = {
+        18977: MatchmakeRequestMessage,
         10100: ClientHelloMessage,
         10101: LoginMessage,
         10108: KeepAliveMessage,
@@ -45,6 +50,10 @@ class LogicLaserMessageFactory:
         14110: AskForBattleEndMessage,
         23456: BattleEndMessage,
         20161: ShutdownStartedMessage,
+        20405 : MatchMakingStatusMessage,
+        20559 : StartLoadingMessage,
+        24112: UdpConnectionInfoMessage,
+
     }
 
     def getMessageName(messageType):

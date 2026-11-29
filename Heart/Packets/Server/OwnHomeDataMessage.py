@@ -177,10 +177,13 @@ class OwnHomeDataMessage(PiranhaMessage):
 
         self.writeBoolean(True)
         self.writeVInt(0)
+        for i in range(0):
+            self.writeVInt(0)
         self.writeVInt(0)
         self.writeVInt(0)
         self.writeVInt(0)
-        
+        for i in range(0):
+            self.writeVInt(0)
 
         self.writeBoolean(True) # Vanity items
         self.writeVInt(len(player.OwnedThumbnails)+len(player.OwnedPins)+len(player.OwnedSprays))
